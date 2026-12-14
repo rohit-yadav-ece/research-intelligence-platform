@@ -37,3 +37,30 @@ class ProcessingJob(Base):
     last_error: Mapped[str | None] = mapped_column(Text, nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
+
+
+class DocumentMeta(Base):
+    """Metadata pulled out of the PDF by the parser (title, authors, page count)."""
+
+    __tablename__ = "document_meta"
+
+    document_id: Mapped[int] = mapped_column(ForeignKey("documents.id"), primary_key=True)
+    title: Mapped[str | None] = mapped_column(String(500), nullable=True)
+    authors: Mapped[str | None] = mapped_column(Text, nullable=True)
+    num_pages: Mapped[int] = mapped_column(Integer, default=0)
+    parser_version: Mapped[str] = mapped_column(String(32), default="")
+
+
+class ParsedBlock(Base):
+    """One text block of a paper, with the page and section it came from."""
+
+    __tablename__ = "parsed_blocks"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    document_id: Mapped[int] = mapped_column(ForeignKey("documents.id"), index=True)
+    page: Mapped[int] = mapped_column(Integer)  # 1-based
+    block_index: Mapped[int] = mapped_column(Integer)  # reading order within the document
+    kind: Mapped[str] = mapped_column(String(16))  # title|authors|heading|paragraph|caption|reference
+    section: Mapped[str] = mapped_column(String(300))
+    text: Mapped[str] = mapped_column(Text)
+    bbox: Mapped[str] = mapped_column(String(80))  # "x0,y0,x1,y1" in PDF points
