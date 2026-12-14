@@ -42,3 +42,21 @@ def make_paper() -> bytes:
     data = doc.tobytes()
     doc.close()
     return data
+
+
+def make_noisy_paper() -> bytes:
+    """3 pages with a running header on each page and a ligature character in the body."""
+    doc = pymupdf.open()
+    R = pymupdf.Rect
+    for i in range(3):
+        p = doc.new_page(width=595, height=842)
+        p.insert_textbox(R(50, 20, 545, 44), "Running Title of the Paper", fontsize=14, fontname="hebo")
+        if i == 0:
+            p.insert_textbox(R(50, 100, 545, 150), "Noisy Paper Title", fontsize=20, fontname="hebo", align=1)
+            p.insert_textbox(R(50, 200, 545, 224), "1 Introduction", fontsize=12, fontname="hebo")
+        body = "We use a \ufb01ne-tuned model and compare it with several baselines on every benchmark. " * 4
+        p.insert_textbox(R(50, 240, 545, 400), body, fontsize=9, fontname="helv")
+        p.insert_textbox(R(250, 815, 350, 835), f"Page {i + 1}", fontsize=9, fontname="helv")
+    data = doc.tobytes()
+    doc.close()
+    return data

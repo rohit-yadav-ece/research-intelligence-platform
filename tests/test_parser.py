@@ -59,3 +59,24 @@ def test_empty_pdf_raises(tmp_path):
     f.write_bytes(d.tobytes())
     with pytest.raises(ValueError, match="no extractable text"):
         parse_pdf(f)
+
+
+def test_running_header_is_removed(tmp_path):
+    from .make_pdf import make_noisy_paper
+
+    f = tmp_path / "noisy.pdf"
+    f.write_bytes(make_noisy_paper())
+    parsed = parse_pdf(f)
+    texts = " ".join(b["text"] for b in parsed.blocks)
+    assert "Running Title" not in texts          # repeated margin text is gone
+    assert not any(b["text"].startswith("Page ") for b in parsed.blocks)
+    assert parsed.title == "Noisy Paper Title"
+    assert any(b["kind"] == "paragraph" for b in parsed.blocks)
+
+
+def test_ligatures_and_hyphenation_are_cleaned():
+    from app.services.parser import _join_lines
+
+    assert _join_lines(["we \ufb01ne-tune and \ufb02ow"]) == "we fine-tune and flow"
+    assert _join_lines(["retrie-", "val works"]) == "retrieval works"
+    assert _join_lines(["state-of-", "the-art"]) == "state-of-the-art"

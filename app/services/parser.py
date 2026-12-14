@@ -5,13 +5,14 @@ Everything here is heuristic (font size, bold, position), so it will be wrong on
 papers. scripts/inspect_parse.py exists so you can eyeball the result on real PDFs.
 """
 import re
+import unicodedata
 from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 
 import pymupdf
 
-PARSER_VERSION = "0.1"
+PARSER_VERSION = "0.2"
 
 KNOWN_HEADINGS = {
     "abstract", "introduction", "background", "related work", "preliminaries", "method", "methods",
@@ -33,6 +34,8 @@ class Blk:
     bold: bool
     n_lines: int
     full_width: bool
+    rel_y0: float = 0.0  # y position as a fraction of page height
+    rel_y1: float = 0.0
 
 
 @dataclass
@@ -49,9 +52,14 @@ def _join_lines(lines: list[str]) -> str:
         if not out:
             out = ln
         elif out.endswith("-") and ln[:1].islower():
-            out = out[:-1] + ln  # "retrie-" + "val" -> "retrieval"
+            last_word = out.split(" ")[-1]
+            if "-" in last_word[:-1]:
+                out += ln  # already a compound ("state-of-" + "the-art"): keep the hyphen
+            else:
+                out = out[:-1] + ln  # line-break hyphen: "retrie-" + "val" -> "retrieval"
         else:
             out += " " + ln
+    out = unicodedata.normalize("NFKC", out)  # ligatures: "\ufb01" -> "fi", so BM25 can match "fine"
     return re.sub(r"\s+", " ", out).strip()
 
 
@@ -91,6 +99,8 @@ def _extract_page_blocks(page, page_no: int) -> list[Blk]:
                 bold=total > 0 and bold_chars / total > 0.6,
                 n_lines=len(lines),
                 full_width=(x1 - x0) > 0.6 * W,
+                rel_y0=y0 / H,
+                rel_y1=y1 / H,
             )
         )
     return _reading_order(blocks, W)
@@ -141,6 +151,25 @@ def _is_heading(blk: Blk, body: float) -> bool:
     return bool(blk.bold and numbered)
 
 
+def _drop_running_headers(pages: list[list[Blk]]) -> list[list[Blk]]:
+    """Remove text that repeats in the top/bottom margin on many pages (running titles, page numbers)."""
+    n = len(pages)
+    if n < 3:
+        return pages
+
+    def sig(b: Blk) -> str:
+        return re.sub(r"\d+", "#", b.text.lower())[:80]
+
+    def in_margin(b: Blk) -> bool:
+        return b.rel_y0 < 0.10 or b.rel_y1 > 0.92
+
+    counts: Counter = Counter()
+    for pg in pages:
+        counts.update({sig(b) for b in pg if in_margin(b)})
+    repeated = {k for k, c in counts.items() if c >= max(3, 0.3 * n)}
+    return [[b for b in pg if not (in_margin(b) and sig(b) in repeated)] for pg in pages]
+
+
 def parse_pdf(path: Path) -> ParsedDoc:
     with pymupdf.open(path) as pdf:
         num_pages = len(pdf)
@@ -148,6 +177,7 @@ def parse_pdf(path: Path) -> ParsedDoc:
             raise ValueError("PDF has no pages")
         pages = [_extract_page_blocks(p, i + 1) for i, p in enumerate(pdf)]
         pdf_title = ((pdf.metadata or {}).get("title") or "").strip()
+    pages = _drop_running_headers(pages)
 
     all_blocks = [b for pg in pages for b in pg]
     if not all_blocks:
@@ -160,7 +190,7 @@ def parse_pdf(path: Path) -> ParsedDoc:
 
     # --- title: biggest text near the top of page 1 -----------------------------------
     title_ids: set[int] = set()
-    first = pages[0]
+    first = pages[0] if pages else []
     top = first[:6]  # first blocks in reading order on page 1
     if top:
         biggest = max(b.size for b in top)
