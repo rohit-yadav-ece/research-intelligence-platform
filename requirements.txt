@@ -6,3 +6,7 @@ python-multipart==0.0.34
 pytest==9.2.0
 httpx==0.29.0
 pymupdf==2.2
+numpy>=1.26
+bm25s==0.3.17
+PyStemmer==3.2.1
+sentence-transformers==6.3.0

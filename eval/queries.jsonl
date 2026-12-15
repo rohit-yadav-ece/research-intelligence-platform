@@ -1,0 +1,45 @@
+# One JSON object per line. papers = arXiv ids. evidence = phrases a relevant passage must contain (any one).
+# Drafted from knowledge of the papers, NOT checked against the parsed text: run scripts/audit_queries.py --show and fix.
+{"id": "q01", "query": "How does the dense retriever choose negative passages while training?", "papers": ["2004.04906"], "evidence": ["in-batch negatives", "in batch negatives"], "type": "method"}
+{"id": "q02", "query": "Which similarity function compares the question vector with a passage vector?", "papers": ["2004.04906"], "evidence": ["dot product"], "type": "method"}
+{"id": "q03", "query": "What happens when the dense scores are combined with a classic keyword scorer?", "papers": ["2004.04906"], "evidence": ["linear combination"], "type": "result"}
+{"id": "q04", "query": "How big is the Wikipedia collection used for retrieval and how long is each passage?", "papers": ["2004.04906"], "evidence": ["21 015 324", "100 words"], "type": "setup"}
+{"id": "q05", "query": "How does the model compute relevance without squashing a whole text into one vector?", "papers": ["2004.12832"], "evidence": ["late interaction", "maxsim"], "type": "concept"}
+{"id": "q06", "query": "Which library performs the vector similarity search for end-to-end retrieval?", "papers": ["2004.12832"], "evidence": ["faiss"], "type": "setup"}
+{"id": "q07", "query": "In what two ways can the generator marginalize over retrieved documents?", "papers": ["2005.11401"], "evidence": ["rag sequence", "rag token"], "type": "concept"}
+{"id": "q08", "query": "What are the retriever and generator components that get combined?", "papers": ["2005.11401"], "evidence": ["bart", "dpr"], "type": "method"}
+{"id": "q09", "query": "What is the external knowledge store and why is it called a memory?", "papers": ["2005.11401"], "evidence": ["non parametric memory"], "type": "concept"}
+{"id": "q10", "query": "Which open-domain question answering datasets are used for evaluation?", "papers": ["2005.11401"], "evidence": ["natural questions", "triviaqa", "webquestions"], "type": "setup"}
+{"id": "q11", "query": "How many datasets make up the heterogeneous zero-shot benchmark?", "papers": ["2104.08663"], "evidence": ["18 publicly available", "18 datasets"], "type": "setup"}
+{"id": "q12", "query": "Which kinds of retrieval models generalised best outside their training domain?", "papers": ["2104.08663"], "evidence": ["late interaction", "re ranking"], "type": "result"}
+{"id": "q13", "query": "Why is the lexical baseline hard to beat on new domains?", "papers": ["2104.08663"], "evidence": ["robust baseline", "strong baseline"], "type": "result"}
+{"id": "q14", "query": "Which ranking metric is used to compare the systems?", "papers": ["2104.08663"], "evidence": ["ndcg 10"], "type": "setup"}
+{"id": "q15", "query": "How are positive pairs built without any labelled data?", "papers": ["2112.09118"], "evidence": ["independent cropping", "cropping"], "type": "method"}
+{"id": "q16", "query": "What training objective teaches the unsupervised retriever?", "papers": ["2112.09118"], "evidence": ["contrastive"], "type": "method"}
+{"id": "q17", "query": "How does the work handle retrieval across many languages?", "papers": ["2112.09118"], "evidence": ["mcontriever", "multilingual"], "type": "result"}
+{"id": "q18", "query": "What text collections are used for pre-training the retriever?", "papers": ["2112.09118"], "evidence": ["ccnet"], "type": "setup"}
+{"id": "q19", "query": "How does the method get a large number of negative examples cheaply?", "papers": ["2112.09118"], "evidence": ["moco", "momentum"], "type": "method"}
+{"id": "q20", "query": "How does the approach use a language model to write an imaginary answer before searching?", "papers": ["2212.10496"], "evidence": ["hypothetical document"], "type": "concept"}
+{"id": "q21", "query": "Which instruction-following model writes the imaginary documents?", "papers": ["2212.10496"], "evidence": ["instructgpt"], "type": "setup"}
+{"id": "q22", "query": "Which encoder turns the generated text into a vector to find real documents?", "papers": ["2212.10496"], "evidence": ["contriever"], "type": "method"}
+{"id": "q23", "query": "On which web search benchmark are the results reported?", "papers": ["2212.10496"], "evidence": ["dl19", "trec dl"], "type": "setup"}
+{"id": "q24", "query": "How does accuracy change with the position of the relevant information in the context?", "papers": ["2307.03172"], "evidence": ["u shaped"], "type": "result"}
+{"id": "q25", "query": "Which commercial and open language models were evaluated?", "papers": ["2307.03172"], "evidence": ["gpt 3 5 turbo", "claude"], "type": "setup"}
+{"id": "q26", "query": "Which synthetic task asks the model to return the value belonging to a given key?", "papers": ["2307.03172"], "evidence": ["key value retrieval"], "type": "setup"}
+{"id": "q27", "query": "Does putting the question before the documents help the model?", "papers": ["2307.03172"], "evidence": ["query aware contextualization"], "type": "result"}
+{"id": "q28", "query": "Which human memory effect resembles the observed behaviour?", "papers": ["2307.03172"], "evidence": ["serial position effect"], "type": "concept"}
+{"id": "q29", "query": "Which metric checks whether the answer is grounded in the retrieved context?", "papers": ["2309.15217"], "evidence": ["faithfulness"], "type": "concept"}
+{"id": "q30", "query": "How is the relevance of an answer to the question estimated?", "papers": ["2309.15217"], "evidence": ["answer relevance"], "type": "method"}
+{"id": "q31", "query": "What does the context relevance score measure?", "papers": ["2309.15217"], "evidence": ["context relevance"], "type": "concept"}
+{"id": "q32", "query": "Which annotated dataset was built to check the metrics against human judgement?", "papers": ["2309.15217"], "evidence": ["wikieval"], "type": "setup"}
+{"id": "q33", "query": "Can the evaluation run without human-written reference answers?", "papers": ["2309.15217"], "evidence": ["reference free"], "type": "concept"}
+{"id": "q34", "query": "Which special tokens let the model decide when to retrieve and judge its own output?", "papers": ["2310.11511"], "evidence": ["reflection tokens"], "type": "concept"}
+{"id": "q35", "query": "Which critique tokens rate relevance, support and usefulness?", "papers": ["2310.11511"], "evidence": ["isrel", "issup", "isuse"], "type": "concept"}
+{"id": "q36", "query": "Which base language model is fine-tuned to become the generator?", "papers": ["2310.11511"], "evidence": ["llama2", "llama 2"], "type": "setup"}
+{"id": "q37", "query": "How can behaviour be steered at inference time without retraining?", "papers": ["2310.11511"], "evidence": ["beam search"], "type": "method"}
+{"id": "q38", "query": "What are the three paradigms of retrieval-augmented generation?", "papers": ["2312.10997"], "evidence": ["naive rag", "advanced rag", "modular rag"], "type": "concept"}
+{"id": "q39", "query": "At which stages of a language model's life can retrieval be added?", "papers": ["2312.10997"], "evidence": ["pre training", "inference stage"], "type": "concept"}
+{"id": "q40", "query": "What qualities and abilities are used to evaluate these systems?", "papers": ["2312.10997"], "evidence": ["noise robustness", "answer faithfulness"], "type": "concept"}
+{"id": "q41", "query": "How do DPR and ColBERT differ in the way they score a query against a passage?", "papers": ["2004.04906", "2004.12832"], "evidence": ["dot product", "maxsim"], "type": "multi"}
+{"id": "q42", "query": "Which works propose ways to evaluate retrieval-augmented generation and what do they measure?", "papers": ["2309.15217", "2312.10997"], "evidence": ["faithfulness", "context relevance"], "type": "multi"}
+{"id": "q43", "query": "What do the unsupervised retriever paper and the benchmark paper say about zero-shot dense retrieval?", "papers": ["2112.09118", "2104.08663"], "evidence": ["zero shot"], "type": "multi"}
