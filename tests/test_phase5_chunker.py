@@ -52,7 +52,7 @@ def test_section_change_always_breaks_a_chunk():
         assert not ("alpha" in c.text and "beta" in c.text)
 
 
-def test_skips_headings_references_front_matter_and_noise():
+def test_skips_headings_references_acknowledgments_and_noise():
     blocks = make([
         (1, "title", "Front matter", "A Big Title For A Paper"),
         (1, "paragraph", "Front matter", para(30, "front")),
@@ -67,7 +67,7 @@ def test_skips_headings_references_front_matter_and_noise():
     _, chunks, stats = chunk_blocks(blocks, target_words=100, max_words=160, min_words=20)
     text = " ".join(c.text for c in chunks)
     assert "keepa" in text
-    for bad in ("fronta", "refa", "thanksa", "Input Context", "Index 4"):
+    for bad in ("refa", "thanksa", "Input Context", "Index 4"):
         assert bad not in text
     assert stats["dropped_noise"] == 3
     assert is_noise("56") and not is_noise("This is a normal sentence about retrieval.")
@@ -111,3 +111,16 @@ def test_parents_group_children_of_same_section():
         p = parents[c.parent_index]
         assert p.section == c.section and c.text in p.text
         assert p.n_words <= 400 + 160
+
+
+def test_text_under_front_matter_is_kept_as_unsectioned():
+    blocks = make([
+        (1, "title", "Front matter", "A Big Title For A Paper"),
+        (1, "authors", "Front matter", "Some Author, Another Author"),
+        (1, "paragraph", "Front matter", para(80, "survey")),
+        (2, "paragraph", "Front matter", para(80, "surveyb")),
+    ])
+    _, chunks, stats = chunk_blocks(blocks, target_words=100, max_words=160, min_words=20)
+    assert chunks and all(c.section == "Unsectioned" for c in chunks)
+    assert "Big Title" not in " ".join(c.text for c in chunks)
+    assert stats["unsectioned_blocks"] == 2

@@ -1,7 +1,8 @@
 """Turn parsed blocks into searchable chunks.
 
 Rules (all measured in words, 1 word ~ 1.3 tokens):
-  * only paragraph + caption blocks are used (headings give the section name, references/front matter are skipped)
+  * only paragraph + caption blocks are used (headings give the section name, references are skipped;
+    text the parser left under "Front matter" is kept and labelled "Unsectioned")
   * consecutive paragraph blocks of the SAME section are merged until the chunk reaches ~target words
     (this also repairs paragraphs the parser split across columns/pages)
   * obvious junk (lone numbers, table cells, 'Input Context Input Context') is dropped and counted
@@ -26,7 +27,7 @@ from ..search_config import search_settings
 CHUNKER_VERSION = "0.1"
 
 SKIP_SECTIONS = {
-    "front matter", "references", "reference", "bibliography",
+    "references", "reference", "bibliography",
     "acknowledgments", "acknowledgements", "acknowledgment", "acknowledgement",
 }
 _PARA_END = (".", "!", "?", ":", '"', "\u201d")
@@ -197,6 +198,11 @@ def chunk_blocks(blocks, target_words=None, max_words=None, min_words=None, pare
         if section.lower() in SKIP_SECTIONS:
             stats["skipped_section"] += 1
             continue
+        if section.lower() == "front matter":
+            # the parser found no heading before this text (e.g. papers with Roman-numeral headings): keep the text,
+            # but do not cite it as "Front matter". Title/author blocks are skipped by kind above.
+            section = "Unsectioned"
+            stats["unsectioned_blocks"] += 1
         text = _WS.sub(" ", b.text or "").strip()
 
         if b.kind == "caption":

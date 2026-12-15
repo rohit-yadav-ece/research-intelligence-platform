@@ -1,0 +1,2691 @@
+{
+  "created_at": "2026-12-15T12:40:48+00:00",
+  "n_queries_used": 41,
+  "n_queries_skipped": 2,
+  "skipped": [
+    {
+      "id": "q39",
+      "reason": "no chunk matches the evidence"
+    },
+    {
+      "id": "q40",
+      "reason": "no chunk matches the evidence"
+    }
+  ],
+  "k": 10,
+  "candidates": 50,
+  "rerank_top_n": 10,
+  "index_meta": {
+    "embed_model": "BAAI/bge-small-en-v1.5",
+    "dim": 384,
+    "with_prefix": true,
+    "n_chunks": 478,
+    "n_documents": 10,
+    "chunker_version": "0.1",
+    "chunk_params": {
+      "target_words": 180,
+      "max_words": 260,
+      "min_words": 60,
+      "parent_max_words": 650
+    },
+    "vectors_reused": 0,
+    "vectors_encoded": 478,
+    "encode_seconds": 70.1,
+    "token_stats": {
+      "p50": 241,
+      "p95": 390,
+      "max": 1108,
+      "over_512": 1
+    },
+    "built_at": "2026-12-15T11:53:48+00:00",
+    "total_seconds": 70.3
+  },
+  "rerank_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "queries": {
+    "q01": {
+      "query": "How does the dense retriever choose negative passages while training?",
+      "papers": [
+        "2004.04906"
+      ],
+      "evidence": [
+        "in-batch negatives",
+        "in batch negatives"
+      ],
+      "n_relevant": 1
+    },
+    "q02": {
+      "query": "Which similarity function compares the question vector with a passage vector?",
+      "papers": [
+        "2004.04906"
+      ],
+      "evidence": [
+        "dot product"
+      ],
+      "n_relevant": 4
+    },
+    "q03": {
+      "query": "What happens when the dense scores are combined with a classic keyword scorer?",
+      "papers": [
+        "2004.04906"
+      ],
+      "evidence": [
+        "linear combination"
+      ],
+      "n_relevant": 1
+    },
+    "q04": {
+      "query": "How big is the Wikipedia collection used for retrieval and how long is each passage?",
+      "papers": [
+        "2004.04906"
+      ],
+      "evidence": [
+        "21 015 324",
+        "100 words"
+      ],
+      "n_relevant": 1
+    },
+    "q05": {
+      "query": "How does the model compute relevance without squashing a whole text into one vector?",
+      "papers": [
+        "2004.12832"
+      ],
+      "evidence": [
+        "late interaction",
+        "maxsim"
+      ],
+      "n_relevant": 22
+    },
+    "q06": {
+      "query": "Which library performs the vector similarity search for end-to-end retrieval?",
+      "papers": [
+        "2004.12832"
+      ],
+      "evidence": [
+        "faiss"
+      ],
+      "n_relevant": 4
+    },
+    "q07": {
+      "query": "In what two ways can the generator marginalize over retrieved documents?",
+      "papers": [
+        "2005.11401"
+      ],
+      "evidence": [
+        "rag sequence",
+        "rag token"
+      ],
+      "n_relevant": 11
+    },
+    "q08": {
+      "query": "What are the retriever and generator components that get combined?",
+      "papers": [
+        "2005.11401"
+      ],
+      "evidence": [
+        "bart",
+        "dpr"
+      ],
+      "n_relevant": 21
+    },
+    "q09": {
+      "query": "What is the external knowledge store and why is it called a memory?",
+      "papers": [
+        "2005.11401"
+      ],
+      "evidence": [
+        "non parametric memory"
+      ],
+      "n_relevant": 8
+    },
+    "q10": {
+      "query": "Which open-domain question answering datasets are used for evaluation?",
+      "papers": [
+        "2005.11401"
+      ],
+      "evidence": [
+        "natural questions",
+        "triviaqa",
+        "webquestions"
+      ],
+      "n_relevant": 7
+    },
+    "q11": {
+      "query": "How many datasets make up the heterogeneous zero-shot benchmark?",
+      "papers": [
+        "2104.08663"
+      ],
+      "evidence": [
+        "18 publicly available",
+        "18 datasets"
+      ],
+      "n_relevant": 4
+    },
+    "q12": {
+      "query": "Which kinds of retrieval models generalised best outside their training domain?",
+      "papers": [
+        "2104.08663"
+      ],
+      "evidence": [
+        "late interaction",
+        "re ranking"
+      ],
+      "n_relevant": 11
+    },
+    "q13": {
+      "query": "Why is the lexical baseline hard to beat on new domains?",
+      "papers": [
+        "2104.08663"
+      ],
+      "evidence": [
+        "robust baseline",
+        "strong baseline"
+      ],
+      "n_relevant": 3
+    },
+    "q14": {
+      "query": "Which ranking metric is used to compare the systems?",
+      "papers": [
+        "2104.08663"
+      ],
+      "evidence": [
+        "ndcg 10"
+      ],
+      "n_relevant": 4
+    },
+    "q15": {
+      "query": "How are positive pairs built without any labelled data?",
+      "papers": [
+        "2112.09118"
+      ],
+      "evidence": [
+        "independent cropping",
+        "cropping"
+      ],
+      "n_relevant": 6
+    },
+    "q16": {
+      "query": "What training objective teaches the unsupervised retriever?",
+      "papers": [
+        "2112.09118"
+      ],
+      "evidence": [
+        "contrastive"
+      ],
+      "n_relevant": 24
+    },
+    "q17": {
+      "query": "How does the work handle retrieval across many languages?",
+      "papers": [
+        "2112.09118"
+      ],
+      "evidence": [
+        "mcontriever",
+        "multilingual"
+      ],
+      "n_relevant": 12
+    },
+    "q18": {
+      "query": "What text collections are used for pre-training the retriever?",
+      "papers": [
+        "2112.09118"
+      ],
+      "evidence": [
+        "ccnet"
+      ],
+      "n_relevant": 5
+    },
+    "q19": {
+      "query": "How does the method get a large number of negative examples cheaply?",
+      "papers": [
+        "2112.09118"
+      ],
+      "evidence": [
+        "moco",
+        "momentum"
+      ],
+      "n_relevant": 11
+    },
+    "q20": {
+      "query": "How does the approach use a language model to write an imaginary answer before searching?",
+      "papers": [
+        "2212.10496"
+      ],
+      "evidence": [
+        "hypothetical document"
+      ],
+      "n_relevant": 3
+    },
+    "q21": {
+      "query": "Which instruction-following model writes the imaginary documents?",
+      "papers": [
+        "2212.10496"
+      ],
+      "evidence": [
+        "instructgpt"
+      ],
+      "n_relevant": 3
+    },
+    "q22": {
+      "query": "Which encoder turns the generated text into a vector to find real documents?",
+      "papers": [
+        "2212.10496"
+      ],
+      "evidence": [
+        "contriever"
+      ],
+      "n_relevant": 9
+    },
+    "q23": {
+      "query": "On which web search benchmark are the results reported?",
+      "papers": [
+        "2212.10496"
+      ],
+      "evidence": [
+        "dl19",
+        "trec dl"
+      ],
+      "n_relevant": 6
+    },
+    "q24": {
+      "query": "How does accuracy change with the position of the relevant information in the context?",
+      "papers": [
+        "2307.03172"
+      ],
+      "evidence": [
+        "u shaped"
+      ],
+      "n_relevant": 11
+    },
+    "q25": {
+      "query": "Which commercial and open language models were evaluated?",
+      "papers": [
+        "2307.03172"
+      ],
+      "evidence": [
+        "gpt 3 5 turbo",
+        "claude"
+      ],
+      "n_relevant": 11
+    },
+    "q26": {
+      "query": "Which synthetic task asks the model to return the value belonging to a given key?",
+      "papers": [
+        "2307.03172"
+      ],
+      "evidence": [
+        "key value retrieval"
+      ],
+      "n_relevant": 10
+    },
+    "q27": {
+      "query": "Does putting the question before the documents help the model?",
+      "papers": [
+        "2307.03172"
+      ],
+      "evidence": [
+        "query aware contextualization"
+      ],
+      "n_relevant": 6
+    },
+    "q28": {
+      "query": "Which human memory effect resembles the observed behaviour?",
+      "papers": [
+        "2307.03172"
+      ],
+      "evidence": [
+        "serial position effect"
+      ],
+      "n_relevant": 1
+    },
+    "q29": {
+      "query": "Which metric checks whether the answer is grounded in the retrieved context?",
+      "papers": [
+        "2309.15217"
+      ],
+      "evidence": [
+        "faithfulness"
+      ],
+      "n_relevant": 13
+    },
+    "q30": {
+      "query": "How is the relevance of an answer to the question estimated?",
+      "papers": [
+        "2309.15217"
+      ],
+      "evidence": [
+        "answer relevance"
+      ],
+      "n_relevant": 12
+    },
+    "q31": {
+      "query": "What does the context relevance score measure?",
+      "papers": [
+        "2309.15217"
+      ],
+      "evidence": [
+        "context relevance"
+      ],
+      "n_relevant": 12
+    },
+    "q32": {
+      "query": "Which annotated dataset was built to check the metrics against human judgement?",
+      "papers": [
+        "2309.15217"
+      ],
+      "evidence": [
+        "wikieval"
+      ],
+      "n_relevant": 6
+    },
+    "q33": {
+      "query": "Can the evaluation run without human-written reference answers?",
+      "papers": [
+        "2309.15217"
+      ],
+      "evidence": [
+        "reference free"
+      ],
+      "n_relevant": 3
+    },
+    "q34": {
+      "query": "Which special tokens let the model decide when to retrieve and judge its own output?",
+      "papers": [
+        "2310.11511"
+      ],
+      "evidence": [
+        "reflection tokens"
+      ],
+      "n_relevant": 23
+    },
+    "q35": {
+      "query": "Which critique tokens rate relevance, support and usefulness?",
+      "papers": [
+        "2310.11511"
+      ],
+      "evidence": [
+        "isrel",
+        "issup",
+        "isuse"
+      ],
+      "n_relevant": 31
+    },
+    "q36": {
+      "query": "Which base language model is fine-tuned to become the generator?",
+      "papers": [
+        "2310.11511"
+      ],
+      "evidence": [
+        "llama2",
+        "llama 2"
+      ],
+      "n_relevant": 10
+    },
+    "q37": {
+      "query": "How can behaviour be steered at inference time without retraining?",
+      "papers": [
+        "2310.11511"
+      ],
+      "evidence": [
+        "beam search"
+      ],
+      "n_relevant": 5
+    },
+    "q38": {
+      "query": "What are the three paradigms of retrieval-augmented generation?",
+      "papers": [
+        "2312.10997"
+      ],
+      "evidence": [
+        "naive rag",
+        "advanced rag",
+        "modular rag"
+      ],
+      "n_relevant": 1
+    },
+    "q41": {
+      "query": "How do DPR and ColBERT differ in the way they score a query against a passage?",
+      "papers": [
+        "2004.04906",
+        "2004.12832"
+      ],
+      "evidence": [
+        "dot product",
+        "maxsim"
+      ],
+      "n_relevant": 13
+    },
+    "q42": {
+      "query": "Which works propose ways to evaluate retrieval-augmented generation and what do they measure?",
+      "papers": [
+        "2309.15217",
+        "2312.10997"
+      ],
+      "evidence": [
+        "faithfulness",
+        "context relevance"
+      ],
+      "n_relevant": 16
+    },
+    "q43": {
+      "query": "What do the unsupervised retriever paper and the benchmark paper say about zero-shot dense retrieval?",
+      "papers": [
+        "2112.09118",
+        "2104.08663"
+      ],
+      "evidence": [
+        "zero shot"
+      ],
+      "n_relevant": 18
+    }
+  },
+  "systems": {
+    "hybrid": {
+      "aggregate": {
+        "hit@5": 0.7560975609756098,
+        "hit@10": 0.8536585365853658,
+        "recall@5": 0.2961018556467193,
+        "recall@10": 0.39758380936501553,
+        "p@5": 0.34146341463414637,
+        "p@10": 0.26097560975609757,
+        "mrr@10": 0.6409214092140921,
+        "ndcg@10": 0.4573159905036415,
+        "doc_hit@5": 0.926829268292683,
+        "doc_coverage@10": 0.8333333333333334,
+        "ci95": {
+          "hit@5": [
+            0.6341463414634146,
+            0.8780487804878049
+          ],
+          "mrr@10": [
+            0.5189363143631435,
+            0.761551490514905
+          ],
+          "ndcg@10": [
+            0.35953749351473824,
+            0.5596218433907314
+          ]
+        },
+        "latency_ms": {
+          "p50": 43.14330000488553,
+          "p95": 66.09900000330526,
+          "mean": 46.067075609022226
+        }
+      },
+      "per_query": [
+        {
+          "id": "q01",
+          "n_relevant": 1,
+          "hit@5": 0.0,
+          "hit@10": 1.0,
+          "recall@5": 0.0,
+          "recall@10": 1.0,
+          "p@5": 0.0,
+          "p@10": 0.1,
+          "mrr@10": 0.16666666666666666,
+          "ndcg@10": 0.3562071871080222,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 6,
+          "top_chunk_ids": [
+            27,
+            13,
+            29,
+            26,
+            20,
+            14,
+            44,
+            12,
+            28,
+            51
+          ]
+        },
+        {
+          "id": "q02",
+          "n_relevant": 4,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.75,
+          "recall@10": 0.75,
+          "p@5": 0.6,
+          "p@10": 0.3,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.592512031964586,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            10,
+            12,
+            9,
+            11,
+            28,
+            4,
+            41,
+            40,
+            78,
+            68
+          ]
+        },
+        {
+          "id": "q03",
+          "n_relevant": 1,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "p@5": 0.2,
+          "p@10": 0.1,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            22,
+            45,
+            2,
+            232,
+            21,
+            214,
+            40,
+            179,
+            208,
+            42
+          ]
+        },
+        {
+          "id": "q04",
+          "n_relevant": 1,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "p@5": 0.2,
+          "p@10": 0.1,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            16,
+            320,
+            321,
+            85,
+            24,
+            6,
+            115,
+            348,
+            365,
+            93
+          ]
+        },
+        {
+          "id": "q05",
+          "n_relevant": 22,
+          "hit@5": 0.0,
+          "hit@10": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "p@5": 0.0,
+          "p@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0,
+          "doc_hit@5": 0.0,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            40,
+            288,
+            9,
+            381,
+            295,
+            12,
+            308,
+            283,
+            41,
+            176
+          ]
+        },
+        {
+          "id": "q06",
+          "n_relevant": 4,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.75,
+          "recall@10": 0.75,
+          "p@5": 0.6,
+          "p@10": 0.3,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.8318724637288826,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            77,
+            78,
+            94,
+            98,
+            95,
+            11,
+            85,
+            68,
+            210,
+            73
+          ]
+        },
+        {
+          "id": "q07",
+          "n_relevant": 11,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.18181818181818182,
+          "recall@10": 0.2727272727272727,
+          "p@5": 0.4,
+          "p@10": 0.3,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.36885567213865283,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            110,
+            122,
+            106,
+            152,
+            109,
+            265,
+            113,
+            143,
+            107,
+            114
+          ]
+        },
+        {
+          "id": "q08",
+          "n_relevant": 21,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.19047619047619047,
+          "recall@10": 0.2857142857142857,
+          "p@5": 0.8,
+          "p@10": 0.6,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.6840182226156365,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            155,
+            112,
+            143,
+            397,
+            107,
+            110,
+            106,
+            109,
+            111,
+            113
+          ]
+        },
+        {
+          "id": "q09",
+          "n_relevant": 8,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.125,
+          "recall@10": 0.5,
+          "p@5": 0.2,
+          "p@10": 0.4,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.4137978585955979,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            449,
+            105,
+            141,
+            127,
+            450,
+            108,
+            107,
+            104,
+            148,
+            465
+          ]
+        },
+        {
+          "id": "q10",
+          "n_relevant": 7,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.2857142857142857,
+          "recall@10": 0.2857142857142857,
+          "p@5": 0.4,
+          "p@10": 0.2,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.44830398990253034,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            150,
+            116,
+            17,
+            200,
+            18,
+            1,
+            5,
+            123,
+            2,
+            41
+          ]
+        },
+        {
+          "id": "q11",
+          "n_relevant": 4,
+          "hit@5": 0.0,
+          "hit@10": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "p@5": 0.0,
+          "p@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            170,
+            167,
+            180,
+            160,
+            162,
+            191,
+            212,
+            169,
+            196,
+            173
+          ]
+        },
+        {
+          "id": "q12",
+          "n_relevant": 11,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.09090909090909091,
+          "recall@10": 0.18181818181818182,
+          "p@5": 0.2,
+          "p@10": 0.2,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.2863459897524692,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            181,
+            28,
+            42,
+            182,
+            252,
+            26,
+            29,
+            267,
+            161,
+            13
+          ]
+        },
+        {
+          "id": "q13",
+          "n_relevant": 3,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 1.0,
+          "p@5": 0.4,
+          "p@10": 0.3,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9325210919548239,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            179,
+            161,
+            191,
+            188,
+            158,
+            157,
+            43,
+            190,
+            175,
+            187
+          ]
+        },
+        {
+          "id": "q14",
+          "n_relevant": 4,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.25,
+          "recall@10": 0.25,
+          "p@5": 0.2,
+          "p@10": 0.1,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.3903800499921017,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            174,
+            246,
+            386,
+            388,
+            91,
+            195,
+            56,
+            86,
+            23,
+            387
+          ]
+        },
+        {
+          "id": "q15",
+          "n_relevant": 6,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.16666666666666666,
+          "recall@10": 0.16666666666666666,
+          "p@5": 0.2,
+          "p@10": 0.1,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.1909208661789347,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            239,
+            241,
+            293,
+            240,
+            13,
+            14,
+            242,
+            238,
+            287,
+            299
+          ]
+        },
+        {
+          "id": "q16",
+          "n_relevant": 24,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.16666666666666666,
+          "recall@10": 0.2916666666666667,
+          "p@5": 0.8,
+          "p@10": 0.7,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.7728378251807518,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            235,
+            237,
+            232,
+            233,
+            252,
+            240,
+            227,
+            228,
+            224,
+            255
+          ]
+        },
+        {
+          "id": "q17",
+          "n_relevant": 12,
+          "hit@5": 0.0,
+          "hit@10": 1.0,
+          "recall@5": 0.0,
+          "recall@10": 0.08333333333333333,
+          "p@5": 0.0,
+          "p@10": 0.1,
+          "mrr@10": 0.1111111111111111,
+          "ndcg@10": 0.06625422345438903,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 9,
+          "top_chunk_ids": [
+            312,
+            314,
+            140,
+            196,
+            225,
+            22,
+            317,
+            141,
+            258,
+            191
+          ]
+        },
+        {
+          "id": "q18",
+          "n_relevant": 5,
+          "hit@5": 0.0,
+          "hit@10": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "p@5": 0.0,
+          "p@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            232,
+            254,
+            141,
+            271,
+            419,
+            233,
+            235,
+            106,
+            107,
+            261
+          ]
+        },
+        {
+          "id": "q19",
+          "n_relevant": 11,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.18181818181818182,
+          "recall@10": 0.2727272727272727,
+          "p@5": 0.4,
+          "p@10": 0.3,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.40350157154648025,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            242,
+            13,
+            265,
+            29,
+            27,
+            26,
+            266,
+            14,
+            42,
+            284
+          ]
+        },
+        {
+          "id": "q20",
+          "n_relevant": 3,
+          "hit@5": 0.0,
+          "hit@10": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "p@5": 0.0,
+          "p@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            312,
+            355,
+            310,
+            317,
+            326,
+            320,
+            314,
+            319,
+            345,
+            323
+          ]
+        },
+        {
+          "id": "q21",
+          "n_relevant": 3,
+          "hit@5": 0.0,
+          "hit@10": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "p@5": 0.0,
+          "p@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            465,
+            310,
+            345,
+            472,
+            435,
+            312,
+            305,
+            294,
+            346,
+            72
+          ]
+        },
+        {
+          "id": "q22",
+          "n_relevant": 9,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.2222222222222222,
+          "recall@10": 0.2222222222222222,
+          "p@5": 0.4,
+          "p@10": 0.2,
+          "mrr@10": 0.3333333333333333,
+          "ndcg@10": 0.20845080532622157,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            9,
+            294,
+            288,
+            113,
+            283,
+            291,
+            106,
+            40,
+            235,
+            74
+          ]
+        },
+        {
+          "id": "q23",
+          "n_relevant": 6,
+          "hit@5": 0.0,
+          "hit@10": 1.0,
+          "recall@5": 0.0,
+          "recall@10": 0.16666666666666666,
+          "p@5": 0.0,
+          "p@10": 0.1,
+          "mrr@10": 0.16666666666666666,
+          "ndcg@10": 0.10778915452451095,
+          "doc_hit@5": 0.0,
+          "first_relevant_rank": 6,
+          "top_chunk_ids": [
+            274,
+            196,
+            198,
+            251,
+            246,
+            299,
+            192,
+            300,
+            180,
+            179
+          ]
+        },
+        {
+          "id": "q24",
+          "n_relevant": 11,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.09090909090909091,
+          "recall@10": 0.2727272727272727,
+          "p@5": 0.2,
+          "p@10": 0.3,
+          "mrr@10": 0.3333333333333333,
+          "ndcg@10": 0.2578753740644927,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            329,
+            338,
+            313,
+            343,
+            321,
+            315,
+            314,
+            342,
+            319,
+            325
+          ]
+        },
+        {
+          "id": "q25",
+          "n_relevant": 11,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.18181818181818182,
+          "recall@10": 0.18181818181818182,
+          "p@5": 0.4,
+          "p@10": 0.2,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.22400556151517553,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            348,
+            317,
+            355,
+            326,
+            314,
+            330,
+            258,
+            347,
+            368,
+            312
+          ]
+        },
+        {
+          "id": "q26",
+          "n_relevant": 10,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.5,
+          "recall@10": 0.7,
+          "p@5": 1.0,
+          "p@10": 0.7,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.7859162856301583,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            316,
+            335,
+            334,
+            333,
+            337,
+            336,
+            338,
+            243,
+            366,
+            311
+          ]
+        },
+        {
+          "id": "q27",
+          "n_relevant": 6,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.3333333333333333,
+          "recall@10": 0.5,
+          "p@5": 0.4,
+          "p@10": 0.3,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.5205324778030482,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            343,
+            465,
+            350,
+            320,
+            317,
+            319,
+            341,
+            348,
+            351,
+            323
+          ]
+        },
+        {
+          "id": "q28",
+          "n_relevant": 1,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "p@5": 0.2,
+          "p@10": 0.1,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            354,
+            347,
+            428,
+            430,
+            404,
+            141,
+            79,
+            143,
+            445,
+            449
+          ]
+        },
+        {
+          "id": "q29",
+          "n_relevant": 13,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.23076923076923078,
+          "recall@10": 0.38461538461538464,
+          "p@5": 0.6,
+          "p@10": 0.5,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.6207622843987102,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            388,
+            378,
+            387,
+            381,
+            321,
+            389,
+            380,
+            432,
+            384,
+            44
+          ]
+        },
+        {
+          "id": "q30",
+          "n_relevant": 12,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.4166666666666667,
+          "recall@10": 0.5,
+          "p@5": 1.0,
+          "p@10": 0.6,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.7125523635307982,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            380,
+            381,
+            384,
+            388,
+            387,
+            379,
+            377,
+            329,
+            319,
+            383
+          ]
+        },
+        {
+          "id": "q31",
+          "n_relevant": 12,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.3333333333333333,
+          "recall@10": 0.4166666666666667,
+          "p@5": 0.8,
+          "p@10": 0.5,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.6300426811446146,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            384,
+            381,
+            387,
+            388,
+            380,
+            319,
+            214,
+            329,
+            378,
+            208
+          ]
+        },
+        {
+          "id": "q32",
+          "n_relevant": 6,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.16666666666666666,
+          "recall@10": 0.16666666666666666,
+          "p@5": 0.2,
+          "p@10": 0.1,
+          "mrr@10": 0.3333333333333333,
+          "ndcg@10": 0.15130120674940675,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            205,
+            382,
+            386,
+            387,
+            430,
+            174,
+            385,
+            383,
+            147,
+            146
+          ]
+        },
+        {
+          "id": "q33",
+          "n_relevant": 3,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "p@5": 0.6,
+          "p@10": 0.3,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9469024295259745,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            378,
+            389,
+            377,
+            430,
+            371,
+            146,
+            147,
+            373,
+            383,
+            119
+          ]
+        },
+        {
+          "id": "q34",
+          "n_relevant": 23,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.17391304347826086,
+          "recall@10": 0.30434782608695654,
+          "p@5": 0.8,
+          "p@10": 0.7,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.7849818707050382,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            408,
+            432,
+            397,
+            414,
+            362,
+            415,
+            448,
+            412,
+            437,
+            443
+          ]
+        },
+        {
+          "id": "q35",
+          "n_relevant": 31,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.0967741935483871,
+          "recall@10": 0.16129032258064516,
+          "p@5": 0.6,
+          "p@10": 0.5,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.5988751049740155,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            416,
+            432,
+            408,
+            407,
+            397,
+            174,
+            431,
+            380,
+            414,
+            477
+          ]
+        },
+        {
+          "id": "q36",
+          "n_relevant": 10,
+          "hit@5": 0.0,
+          "hit@10": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "p@5": 0.0,
+          "p@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0,
+          "doc_hit@5": 0.0,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            104,
+            360,
+            345,
+            347,
+            140,
+            346,
+            312,
+            303,
+            304,
+            113
+          ]
+        },
+        {
+          "id": "q37",
+          "n_relevant": 5,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.4,
+          "recall@10": 0.6,
+          "p@5": 0.4,
+          "p@10": 0.3,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.6601396023754075,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            425,
+            426,
+            416,
+            403,
+            404,
+            413,
+            360,
+            415,
+            409,
+            38
+          ]
+        },
+        {
+          "id": "q38",
+          "n_relevant": 1,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "p@5": 0.2,
+          "p@10": 0.1,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            478,
+            136,
+            104,
+            389,
+            378,
+            402,
+            393,
+            371,
+            395,
+            396
+          ]
+        },
+        {
+          "id": "q41",
+          "n_relevant": 13,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.07692307692307693,
+          "recall@10": 0.23076923076923078,
+          "p@5": 0.2,
+          "p@10": 0.3,
+          "mrr@10": 0.3333333333333333,
+          "ndcg@10": 0.2578753740644927,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            57,
+            45,
+            75,
+            86,
+            52,
+            44,
+            67,
+            68,
+            93,
+            30
+          ],
+          "doc_coverage@10": 1.0
+        },
+        {
+          "id": "q42",
+          "n_relevant": 16,
+          "hit@5": 0.0,
+          "hit@10": 1.0,
+          "recall@5": 0.0,
+          "recall@10": 0.125,
+          "p@5": 0.0,
+          "p@10": 0.2,
+          "mrr@10": 0.16666666666666666,
+          "ndcg@10": 0.14201905717762703,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 6,
+          "top_chunk_ids": [
+            402,
+            386,
+            371,
+            373,
+            376,
+            380,
+            377,
+            143,
+            140,
+            391
+          ],
+          "doc_coverage@10": 0.5
+        },
+        {
+          "id": "q43",
+          "n_relevant": 18,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.1111111111111111,
+          "recall@10": 0.2777777777777778,
+          "p@5": 0.4,
+          "p@10": 0.5,
+          "mrr@10": 0.3333333333333333,
+          "ndcg@10": 0.4016049330257501,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            290,
+            283,
+            195,
+            285,
+            222,
+            197,
+            246,
+            163,
+            228,
+            226
+          ],
+          "doc_coverage@10": 1.0
+        }
+      ]
+    },
+    "hybrid_rerank": {
+      "aggregate": {
+        "hit@5": 0.7073170731707317,
+        "hit@10": 0.8536585365853658,
+        "recall@5": 0.2717657463689346,
+        "recall@10": 0.39758380936501553,
+        "p@5": 0.3707317073170732,
+        "p@10": 0.26097560975609757,
+        "mrr@10": 0.5868563685636856,
+        "ndcg@10": 0.4197847238928783,
+        "doc_hit@5": 0.8780487804878049,
+        "doc_coverage@10": 0.8333333333333334,
+        "ci95": {
+          "hit@5": [
+            0.5609756097560976,
+            0.8536585365853658
+          ],
+          "mrr@10": [
+            0.459820460704607,
+            0.7098323170731706
+          ],
+          "ndcg@10": [
+            0.33260953268850163,
+            0.511364881427718
+          ]
+        },
+        "latency_ms": {
+          "p50": 995.782700003474,
+          "p95": 1138.9022000075784,
+          "mean": 982.9024560966035
+        }
+      },
+      "per_query": [
+        {
+          "id": "q01",
+          "n_relevant": 1,
+          "hit@5": 0.0,
+          "hit@10": 1.0,
+          "recall@5": 0.0,
+          "recall@10": 1.0,
+          "p@5": 0.0,
+          "p@10": 0.1,
+          "mrr@10": 0.125,
+          "ndcg@10": 0.31546487678572877,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 8,
+          "top_chunk_ids": [
+            20,
+            26,
+            13,
+            51,
+            27,
+            44,
+            12,
+            14,
+            29,
+            28
+          ]
+        },
+        {
+          "id": "q02",
+          "n_relevant": 4,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.75,
+          "recall@10": 0.75,
+          "p@5": 0.6,
+          "p@10": 0.3,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.6096199500078984,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            10,
+            12,
+            9,
+            28,
+            11,
+            41,
+            40,
+            4,
+            68,
+            78
+          ]
+        },
+        {
+          "id": "q03",
+          "n_relevant": 1,
+          "hit@5": 0.0,
+          "hit@10": 1.0,
+          "recall@5": 0.0,
+          "recall@10": 1.0,
+          "p@5": 0.0,
+          "p@10": 0.1,
+          "mrr@10": 0.125,
+          "ndcg@10": 0.31546487678572877,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 8,
+          "top_chunk_ids": [
+            40,
+            232,
+            21,
+            2,
+            45,
+            208,
+            179,
+            22,
+            214,
+            42
+          ]
+        },
+        {
+          "id": "q04",
+          "n_relevant": 1,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "p@5": 0.2,
+          "p@10": 0.1,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            16,
+            115,
+            6,
+            85,
+            93,
+            321,
+            348,
+            320,
+            24,
+            365
+          ]
+        },
+        {
+          "id": "q05",
+          "n_relevant": 22,
+          "hit@5": 0.0,
+          "hit@10": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "p@5": 0.0,
+          "p@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0,
+          "doc_hit@5": 0.0,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            288,
+            381,
+            283,
+            40,
+            308,
+            176,
+            9,
+            12,
+            41,
+            295
+          ]
+        },
+        {
+          "id": "q06",
+          "n_relevant": 4,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.5,
+          "recall@10": 0.75,
+          "p@5": 0.4,
+          "p@10": 0.3,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.5363781864793108,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            11,
+            77,
+            85,
+            98,
+            94,
+            78,
+            95,
+            73,
+            68,
+            210
+          ]
+        },
+        {
+          "id": "q07",
+          "n_relevant": 11,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.18181818181818182,
+          "recall@10": 0.2727272727272727,
+          "p@5": 0.4,
+          "p@10": 0.3,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.3746661058764784,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            110,
+            106,
+            122,
+            113,
+            109,
+            152,
+            107,
+            114,
+            265,
+            143
+          ]
+        },
+        {
+          "id": "q08",
+          "n_relevant": 21,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.19047619047619047,
+          "recall@10": 0.2857142857142857,
+          "p@5": 0.8,
+          "p@10": 0.6,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.643121141594021,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            112,
+            106,
+            113,
+            107,
+            155,
+            109,
+            110,
+            111,
+            397,
+            143
+          ]
+        },
+        {
+          "id": "q09",
+          "n_relevant": 8,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.375,
+          "recall@10": 0.5,
+          "p@5": 0.6,
+          "p@10": 0.4,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.4793111553823665,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            449,
+            105,
+            108,
+            104,
+            141,
+            450,
+            107,
+            127,
+            465,
+            148
+          ]
+        },
+        {
+          "id": "q10",
+          "n_relevant": 7,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.2857142857142857,
+          "recall@10": 0.2857142857142857,
+          "p@5": 0.4,
+          "p@10": 0.2,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.31086582344538494,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            1,
+            116,
+            150,
+            2,
+            5,
+            17,
+            200,
+            41,
+            123,
+            18
+          ]
+        },
+        {
+          "id": "q11",
+          "n_relevant": 4,
+          "hit@5": 0.0,
+          "hit@10": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "p@5": 0.0,
+          "p@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            191,
+            170,
+            167,
+            180,
+            162,
+            196,
+            160,
+            173,
+            169,
+            212
+          ]
+        },
+        {
+          "id": "q12",
+          "n_relevant": 11,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.18181818181818182,
+          "recall@10": 0.18181818181818182,
+          "p@5": 0.4,
+          "p@10": 0.2,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.33013764944712026,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            161,
+            182,
+            181,
+            42,
+            26,
+            252,
+            13,
+            28,
+            267,
+            29
+          ]
+        },
+        {
+          "id": "q13",
+          "n_relevant": 3,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "p@5": 0.6,
+          "p@10": 0.3,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            179,
+            161,
+            157,
+            158,
+            190,
+            191,
+            188,
+            187,
+            43,
+            175
+          ]
+        },
+        {
+          "id": "q14",
+          "n_relevant": 4,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.25,
+          "recall@10": 0.25,
+          "p@5": 0.2,
+          "p@10": 0.1,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.24630238874073,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            23,
+            174,
+            246,
+            388,
+            86,
+            386,
+            387,
+            91,
+            195,
+            56
+          ]
+        },
+        {
+          "id": "q15",
+          "n_relevant": 6,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.16666666666666666,
+          "recall@10": 0.16666666666666666,
+          "p@5": 0.2,
+          "p@10": 0.1,
+          "mrr@10": 0.2,
+          "ndcg@10": 0.11706259313796355,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 5,
+          "top_chunk_ids": [
+            239,
+            14,
+            238,
+            13,
+            241,
+            242,
+            240,
+            293,
+            299,
+            287
+          ]
+        },
+        {
+          "id": "q16",
+          "n_relevant": 24,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.16666666666666666,
+          "recall@10": 0.2916666666666667,
+          "p@5": 0.8,
+          "p@10": 0.7,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.7280855459907165,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            227,
+            255,
+            233,
+            228,
+            224,
+            235,
+            237,
+            240,
+            232,
+            252
+          ]
+        },
+        {
+          "id": "q17",
+          "n_relevant": 12,
+          "hit@5": 0.0,
+          "hit@10": 1.0,
+          "recall@5": 0.0,
+          "recall@10": 0.08333333333333333,
+          "p@5": 0.0,
+          "p@10": 0.1,
+          "mrr@10": 0.16666666666666666,
+          "ndcg@10": 0.07839826897867533,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 6,
+          "top_chunk_ids": [
+            140,
+            141,
+            225,
+            191,
+            22,
+            258,
+            314,
+            196,
+            312,
+            317
+          ]
+        },
+        {
+          "id": "q18",
+          "n_relevant": 5,
+          "hit@5": 0.0,
+          "hit@10": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "p@5": 0.0,
+          "p@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            233,
+            271,
+            232,
+            106,
+            235,
+            254,
+            107,
+            419,
+            141,
+            261
+          ]
+        },
+        {
+          "id": "q19",
+          "n_relevant": 11,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.18181818181818182,
+          "recall@10": 0.2727272727272727,
+          "p@5": 0.4,
+          "p@10": 0.3,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.42838543210841196,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            265,
+            242,
+            13,
+            27,
+            29,
+            14,
+            284,
+            266,
+            42,
+            26
+          ]
+        },
+        {
+          "id": "q20",
+          "n_relevant": 3,
+          "hit@5": 0.0,
+          "hit@10": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "p@5": 0.0,
+          "p@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0,
+          "doc_hit@5": 0.0,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            326,
+            319,
+            312,
+            320,
+            314,
+            355,
+            317,
+            345,
+            323,
+            310
+          ]
+        },
+        {
+          "id": "q21",
+          "n_relevant": 3,
+          "hit@5": 0.0,
+          "hit@10": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "p@5": 0.0,
+          "p@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            305,
+            294,
+            345,
+            465,
+            312,
+            346,
+            435,
+            472,
+            72,
+            310
+          ]
+        },
+        {
+          "id": "q22",
+          "n_relevant": 9,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.2222222222222222,
+          "recall@10": 0.2222222222222222,
+          "p@5": 0.4,
+          "p@10": 0.2,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.3833427799846345,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            288,
+            283,
+            9,
+            294,
+            40,
+            74,
+            106,
+            291,
+            113,
+            235
+          ]
+        },
+        {
+          "id": "q23",
+          "n_relevant": 6,
+          "hit@5": 0.0,
+          "hit@10": 1.0,
+          "recall@5": 0.0,
+          "recall@10": 0.16666666666666666,
+          "p@5": 0.0,
+          "p@10": 0.1,
+          "mrr@10": 0.16666666666666666,
+          "ndcg@10": 0.10778915452451095,
+          "doc_hit@5": 0.0,
+          "first_relevant_rank": 6,
+          "top_chunk_ids": [
+            251,
+            179,
+            274,
+            196,
+            246,
+            299,
+            180,
+            192,
+            198,
+            300
+          ]
+        },
+        {
+          "id": "q24",
+          "n_relevant": 11,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.18181818181818182,
+          "recall@10": 0.2727272727272727,
+          "p@5": 0.4,
+          "p@10": 0.3,
+          "mrr@10": 0.3333333333333333,
+          "ndcg@10": 0.2684550357175426,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            338,
+            329,
+            315,
+            313,
+            343,
+            321,
+            325,
+            319,
+            314,
+            342
+          ]
+        },
+        {
+          "id": "q25",
+          "n_relevant": 11,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.18181818181818182,
+          "recall@10": 0.18181818181818182,
+          "p@5": 0.4,
+          "p@10": 0.2,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.33013764944712026,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            314,
+            330,
+            317,
+            326,
+            355,
+            312,
+            348,
+            347,
+            258,
+            368
+          ]
+        },
+        {
+          "id": "q26",
+          "n_relevant": 10,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.5,
+          "recall@10": 0.7,
+          "p@5": 1.0,
+          "p@10": 0.7,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.7967610662472991,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            316,
+            335,
+            334,
+            337,
+            333,
+            338,
+            336,
+            311,
+            366,
+            243
+          ]
+        },
+        {
+          "id": "q27",
+          "n_relevant": 6,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.5,
+          "recall@10": 0.5,
+          "p@5": 0.6,
+          "p@10": 0.3,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.5842273861585909,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            343,
+            320,
+            317,
+            341,
+            323,
+            319,
+            350,
+            351,
+            348,
+            465
+          ]
+        },
+        {
+          "id": "q28",
+          "n_relevant": 1,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "p@5": 0.2,
+          "p@10": 0.1,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            354,
+            347,
+            141,
+            143,
+            428,
+            430,
+            445,
+            449,
+            404,
+            79
+          ]
+        },
+        {
+          "id": "q29",
+          "n_relevant": 13,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.23076923076923078,
+          "recall@10": 0.38461538461538464,
+          "p@5": 0.6,
+          "p@10": 0.5,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.6055047656192208,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            378,
+            389,
+            321,
+            387,
+            381,
+            388,
+            380,
+            44,
+            432,
+            384
+          ]
+        },
+        {
+          "id": "q30",
+          "n_relevant": 12,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.4166666666666667,
+          "recall@10": 0.5,
+          "p@5": 1.0,
+          "p@10": 0.6,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.7273298443105218,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            380,
+            381,
+            384,
+            387,
+            383,
+            388,
+            377,
+            329,
+            379,
+            319
+          ]
+        },
+        {
+          "id": "q31",
+          "n_relevant": 12,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.3333333333333333,
+          "recall@10": 0.4166666666666667,
+          "p@5": 0.8,
+          "p@10": 0.5,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.6275071330616558,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            381,
+            384,
+            387,
+            380,
+            388,
+            208,
+            378,
+            214,
+            329,
+            319
+          ]
+        },
+        {
+          "id": "q32",
+          "n_relevant": 6,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.16666666666666666,
+          "recall@10": 0.16666666666666666,
+          "p@5": 0.2,
+          "p@10": 0.1,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.1909208661789347,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            382,
+            386,
+            385,
+            387,
+            146,
+            174,
+            430,
+            147,
+            205,
+            383
+          ]
+        },
+        {
+          "id": "q33",
+          "n_relevant": 3,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "p@5": 0.6,
+          "p@10": 0.3,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.8854598815714874,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            389,
+            430,
+            371,
+            147,
+            378,
+            146,
+            373,
+            377,
+            119,
+            383
+          ]
+        },
+        {
+          "id": "q34",
+          "n_relevant": 23,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.21739130434782608,
+          "recall@10": 0.30434782608695654,
+          "p@5": 1.0,
+          "p@10": 0.7,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.7909506325094736,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            415,
+            397,
+            414,
+            408,
+            432,
+            448,
+            362,
+            443,
+            437,
+            412
+          ]
+        },
+        {
+          "id": "q35",
+          "n_relevant": 31,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.0967741935483871,
+          "recall@10": 0.16129032258064516,
+          "p@5": 0.6,
+          "p@10": 0.5,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.5370079586075637,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            416,
+            397,
+            407,
+            408,
+            432,
+            431,
+            414,
+            174,
+            380,
+            477
+          ]
+        },
+        {
+          "id": "q36",
+          "n_relevant": 10,
+          "hit@5": 0.0,
+          "hit@10": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "p@5": 0.0,
+          "p@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0,
+          "doc_hit@5": 0.0,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            345,
+            346,
+            104,
+            360,
+            347,
+            304,
+            303,
+            113,
+            312,
+            140
+          ]
+        },
+        {
+          "id": "q37",
+          "n_relevant": 5,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.6,
+          "recall@10": 0.6,
+          "p@5": 0.6,
+          "p@10": 0.3,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.6843515475204855,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            415,
+            425,
+            409,
+            404,
+            426,
+            416,
+            38,
+            403,
+            413,
+            360
+          ]
+        },
+        {
+          "id": "q38",
+          "n_relevant": 1,
+          "hit@5": 0.0,
+          "hit@10": 1.0,
+          "recall@5": 0.0,
+          "recall@10": 1.0,
+          "p@5": 0.0,
+          "p@10": 0.1,
+          "mrr@10": 0.16666666666666666,
+          "ndcg@10": 0.3562071871080222,
+          "doc_hit@5": 0.0,
+          "first_relevant_rank": 6,
+          "top_chunk_ids": [
+            402,
+            395,
+            371,
+            396,
+            104,
+            478,
+            389,
+            378,
+            136,
+            393
+          ]
+        },
+        {
+          "id": "q41",
+          "n_relevant": 13,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.15384615384615385,
+          "recall@10": 0.23076923076923078,
+          "p@5": 0.4,
+          "p@10": 0.3,
+          "mrr@10": 0.3333333333333333,
+          "ndcg@10": 0.2781981696179509,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            45,
+            30,
+            68,
+            75,
+            52,
+            57,
+            44,
+            86,
+            93,
+            67
+          ],
+          "doc_coverage@10": 1.0
+        },
+        {
+          "id": "q42",
+          "n_relevant": 16,
+          "hit@5": 0.0,
+          "hit@10": 1.0,
+          "recall@5": 0.0,
+          "recall@10": 0.125,
+          "p@5": 0.0,
+          "p@10": 0.2,
+          "mrr@10": 0.1111111111111111,
+          "ndcg@10": 0.12987501165334076,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 9,
+          "top_chunk_ids": [
+            371,
+            402,
+            373,
+            140,
+            143,
+            376,
+            377,
+            386,
+            380,
+            391
+          ],
+          "doc_coverage@10": 0.5
+        },
+        {
+          "id": "q43",
+          "n_relevant": 18,
+          "hit@5": 1.0,
+          "hit@10": 1.0,
+          "recall@5": 0.1111111111111111,
+          "recall@10": 0.2777777777777778,
+          "p@5": 0.4,
+          "p@10": 0.5,
+          "mrr@10": 0.3333333333333333,
+          "ndcg@10": 0.4138836150091172,
+          "doc_hit@5": 1.0,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            290,
+            283,
+            163,
+            226,
+            228,
+            285,
+            246,
+            195,
+            222,
+            197
+          ],
+          "doc_coverage@10": 1.0
+        }
+      ]
+    }
+  }
+}
